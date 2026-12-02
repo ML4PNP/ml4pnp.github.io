@@ -3,7 +3,7 @@
 featured_news_delay: 5
 featured_news:
   - 2026-10-09-p600-mindlab
-  - 2026-03-25-paper
+  - 2026-12-02-melissa-defence
   - 2026-06-20-ohbm2026
   - 2026-08-17-Ymke-Review
   - 2026-09-30-Julio_Visit
